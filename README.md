@@ -16,6 +16,11 @@ The project currently demonstrates two estimated routing options:
 - A direct route between selected locations.
 - A flood-aware alternative that considers elevation and simulated rainfall.
 
+<img width="941" height="588" alt="image" src="https://github.com/user-attachments/assets/3305c19a-ac41-4280-9933-6fe0eb05269c" />
+<img width="941" height="588" alt="image" src="https://github.com/user-attachments/assets/81339693-6708-4f56-9be4-80cfec858961" />
+
+
+
 ## What Makes AquaRoute AIUseful?
 
 AquaRoute-AI provides an accessible prototype for exploring waterlogging risk during urban travel planning.
